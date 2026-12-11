@@ -75,6 +75,7 @@ shinyUI(
         href = "mailto:samhallsanalys@regiondalarna.se",
         "samhallsanalys@regiondalarna.se"
       )
-    )
+    ),
+    julspecial(figur = "buss", ljus_farger = c("#158daf", "#8edded", "#ffd378", "#158daf", "#b6f0fd"))
   )
 )
